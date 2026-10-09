@@ -18,3 +18,5 @@ Documentação oficial em português do Brasil. Aplicativo **0.3.2**, framework 
 ## Comunidade
 
 [Discussions](https://github.com/BrunodosSantosVaz/screenfakecam/discussions), [issues](https://github.com/BrunodosSantosVaz/screenfakecam/issues) e painéis públicos: [Planejamento](https://github.com/users/BrunodosSantosVaz/projects/22), [Execução](https://github.com/users/BrunodosSantosVaz/projects/23), [Bugs](https://github.com/users/BrunodosSantosVaz/projects/24). Visitantes têm leitura; edição exige autorização. [Segurança](Seguranca) apresenta o canal privado de relato. [Design](Design) inclui identidade e imagem social pronta; upload personalizado permanece pendente de interface autenticada.
+
+A atualização da branch confiada exige uma [ponte temporária de validação](Operacao#ponte-de-compatibilidade-do-validador-confiado); sua remoção segue em tarefa própria antes do encerramento da migração.

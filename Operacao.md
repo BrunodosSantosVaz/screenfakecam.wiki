@@ -16,3 +16,9 @@ Big Bang **2.0.0** instalado pelo atualizador oficial com verificação SHA-256 
 Publicar sem release conserva versão e bytes do artefato. Executa-se simulação antes da publicação real autorizada, revisão independente e CI do SHA entregue. A Wiki precisa estar publicada e validada; nenhum scanner ou teste é desligado. Na finalização, apenas branches incorporadas e sem trabalho exclusivo são removidas.
 
 Os recibos finais de CI/publicação são registrados na issue; referências históricas a v1.5.5 documentam a manutenção anterior e não o framework instalado agora. Não se presume novo ensaio físico, novo backup externo ou novo deploy do binário por atualizar documentação.
+
+## Ponte de compatibilidade do validador confiado
+
+A branch de destino ainda executa o Big Bang 1.5.5 para julgar o PR de atualização. Esse código confiado lê RNs locais e a tabela de dependências de STACK.md; ele ainda não sabe resolver a Wiki. O commit [`c88b3aeb21bdbb8b5c84a7aa8f202376f23e2c86`](https://github.com/BrunodosSantosVaz/screenfakecam/commit/c88b3aeb21bdbb8b5c84a7aa8f202376f23e2c86) preserva somente esses contratos de entrada, explicitamente classificados no manifesto. A documentação oficial continua na Wiki. Nenhum portão é desligado ou substituído.
+
+Depois da atualização oficial na main/develop, uma tarefa própria remove os contratos transitórios, pois o validador 2.0.0 lê os aliases da Wiki publicada. Essa remoção passa por PR, CI e revisão independente. RNs/aceites e artefato continuam inalterados. A migração só termina depois dessa segunda etapa; a presença temporária é declarada, não conclusão documental definitiva.
