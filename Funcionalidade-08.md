@@ -1,6 +1,6 @@
 # Tema, recursos e acessibilidade
 
-Código documentado `57179094f500dea3311c366f651c0a7de50658b9`. Requisitos: RN-0003, RF-DESIGN.
+Código documentado `84dad435d16e169d16721bec724ca3ac1c6c3069`. Requisitos: RN-0003, RF-DESIGN.
 
 ## Finalidade
 
@@ -36,16 +36,16 @@ SVGs e CSS do kit permanecem contratos visuais necessários; screenshots da inte
 
 ## Fontes e evidências
 
-- [app/src/main/AndroidManifest.xml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/app/src/main/AndroidManifest.xml)
-- [app/src/main/java/io/github/brunodossantosvaz/screenfakecam/ui/theme/Theme.kt](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/app/src/main/java/io/github/brunodossantosvaz/screenfakecam/ui/theme/Theme.kt)
-- [app/src/main/res/drawable/ic_launcher_foreground.xml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/app/src/main/res/drawable/ic_launcher_foreground.xml)
-- [app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml)
-- [app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml)
-- [app/src/main/res/values/ic_launcher.xml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/app/src/main/res/values/ic_launcher.xml)
-- [app/src/main/res/values/strings.xml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/app/src/main/res/values/strings.xml)
-- [docs/design/icone.svg](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/docs/design/icone.svg)
-- [docs/design/logo.svg](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/docs/design/logo.svg)
-- [docs/design/tokens.css](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/docs/design/tokens.css)
+- [app/src/main/AndroidManifest.xml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/app/src/main/AndroidManifest.xml)
+- [app/src/main/java/io/github/brunodossantosvaz/screenfakecam/ui/theme/Theme.kt](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/app/src/main/java/io/github/brunodossantosvaz/screenfakecam/ui/theme/Theme.kt)
+- [app/src/main/res/drawable/ic_launcher_foreground.xml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/app/src/main/res/drawable/ic_launcher_foreground.xml)
+- [app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml)
+- [app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml)
+- [app/src/main/res/values/ic_launcher.xml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/app/src/main/res/values/ic_launcher.xml)
+- [app/src/main/res/values/strings.xml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/app/src/main/res/values/strings.xml)
+- [docs/design/icone.svg](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/docs/design/icone.svg)
+- [docs/design/logo.svg](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/docs/design/logo.svg)
+- [docs/design/tokens.css](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/docs/design/tokens.css)
 - Cenário existente `app/src/test/java/io/github/brunodossantosvaz/screenfakecam/ui/LauncherIconTest.kt:LauncherIconTest`.
 
 Os caminhos e cenários acima demonstram rastreabilidade; o resultado da execução é conferido na CI do SHA entregue.

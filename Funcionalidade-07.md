@@ -1,6 +1,6 @@
 # Resultado e política de links
 
-Código documentado `57179094f500dea3311c366f651c0a7de50658b9`. Requisitos: RN-0006, RN-0007.
+Código documentado `84dad435d16e169d16721bec724ca3ac1c6c3069`. Requisitos: RN-0006, RN-0007.
 
 ## Finalidade
 
@@ -36,8 +36,8 @@ Nenhum link abre automaticamente. Rede e privacidade do navegador ou aplicativo 
 
 ## Fontes e evidências
 
-- [app/src/main/java/io/github/brunodossantosvaz/screenfakecam/domain/LinkPolicy.kt](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/app/src/main/java/io/github/brunodossantosvaz/screenfakecam/domain/LinkPolicy.kt)
-- [app/src/main/java/io/github/brunodossantosvaz/screenfakecam/ui/CodeResultScreen.kt](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/app/src/main/java/io/github/brunodossantosvaz/screenfakecam/ui/CodeResultScreen.kt)
+- [app/src/main/java/io/github/brunodossantosvaz/screenfakecam/domain/LinkPolicy.kt](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/app/src/main/java/io/github/brunodossantosvaz/screenfakecam/domain/LinkPolicy.kt)
+- [app/src/main/java/io/github/brunodossantosvaz/screenfakecam/ui/CodeResultScreen.kt](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/app/src/main/java/io/github/brunodossantosvaz/screenfakecam/ui/CodeResultScreen.kt)
 - Cenário existente `app/src/test/java/io/github/brunodossantosvaz/screenfakecam/domain/LinkPolicyTest.kt:LinkPolicyTest`.
 
 Os caminhos e cenários acima demonstram rastreabilidade; o resultado da execução é conferido na CI do SHA entregue.

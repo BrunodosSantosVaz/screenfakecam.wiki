@@ -1,6 +1,6 @@
 # Build, contratos e distribuição
 
-Código documentado `57179094f500dea3311c366f651c0a7de50658b9`. Requisitos: RF-ENTREGA.
+Código documentado `84dad435d16e169d16721bec724ca3ac1c6c3069`. Requisitos: RF-ENTREGA.
 
 ## Finalidade
 
@@ -36,19 +36,19 @@ Produção usa APK v0.3.2 assinado com SHA-256 publicado. Tests de lock, arquite
 
 ## Fontes e evidências
 
-- [app/build.gradle.kts](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/app/build.gradle.kts)
-- [app/gradle.lockfile](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/app/gradle.lockfile)
-- [app/proguard-rules.pro](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/app/proguard-rules.pro)
-- [build.gradle.kts](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/build.gradle.kts)
-- [gradle.properties](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/gradle.properties)
-- [gradle/libs.versions.toml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/gradle/libs.versions.toml)
-- [gradle/wrapper/gradle-wrapper.jar](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/gradle/wrapper/gradle-wrapper.jar)
-- [gradle/wrapper/gradle-wrapper.properties](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/gradle/wrapper/gradle-wrapper.properties)
-- [gradlew](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/gradlew)
-- [gradlew.bat](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/gradlew.bat)
-- [packaging/android/build.sh](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/packaging/android/build.sh)
-- [settings.gradle.kts](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/settings.gradle.kts)
-- [version.properties](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/version.properties)
+- [app/build.gradle.kts](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/app/build.gradle.kts)
+- [app/gradle.lockfile](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/app/gradle.lockfile)
+- [app/proguard-rules.pro](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/app/proguard-rules.pro)
+- [build.gradle.kts](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/build.gradle.kts)
+- [gradle.properties](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/gradle.properties)
+- [gradle/libs.versions.toml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/gradle/libs.versions.toml)
+- [gradle/wrapper/gradle-wrapper.jar](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/gradle/wrapper/gradle-wrapper.jar)
+- [gradle/wrapper/gradle-wrapper.properties](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/gradle/wrapper/gradle-wrapper.properties)
+- [gradlew](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/gradlew)
+- [gradlew.bat](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/gradlew.bat)
+- [packaging/android/build.sh](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/packaging/android/build.sh)
+- [settings.gradle.kts](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/settings.gradle.kts)
+- [version.properties](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/version.properties)
 - Cenário existente `app/src/test/java/io/github/brunodossantosvaz/screenfakecam/infrastructure/ReleaseDependencyLockTest.kt:ReleaseDependencyLockTest`.
 
 Os caminhos e cenários acima demonstram rastreabilidade; o resultado da execução é conferido na CI do SHA entregue.

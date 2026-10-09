@@ -1,6 +1,6 @@
 # Esteira, manutenção e documentação pública
 
-Código documentado `57179094f500dea3311c366f651c0a7de50658b9`. Requisitos: RF-ENTREGA.
+Código documentado `84dad435d16e169d16721bec724ca3ac1c6c3069`. Requisitos: RF-ENTREGA.
 
 ## Finalidade
 
@@ -8,7 +8,7 @@ Organizar entrega com CI, revisão independente, homologação, publicação e l
 
 ## Atores
 
-Dono decide escopo e produção; IA assume issue em worktree próprio; GitHub Actions aplica contratos gerados pelo Big Bang 2.0.0.
+Dono decide escopo e produção; IA assume issue em worktree próprio; GitHub Actions aplica contratos gerados pelo Big Bang 2.0.1.
 
 ## Pré-condições
 
@@ -32,40 +32,40 @@ Público lê painéis; editar exige permissão explícita. Só dono autorizado l
 
 ## Resultados
 
-Framework 2.0.0 instalado pelo atualizador oficial com hash e atestação; matriz pública cobre fontes do sistema. Testes do framework são evidência da release oficial, distinta da CI de integração deste projeto. Social preview pronto não implica upload confirmado.
+Framework 2.0.1 instalado pelo atualizador oficial com hash e atestação; matriz pública cobre fontes do sistema. Testes do framework são evidência da release oficial, distinta da CI de integração deste projeto. Social preview pronto não implica upload confirmado.
 
 ## Fontes e evidências
 
-- [.bigbang-producao.json](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/.bigbang-producao.json)
-- [.github/ISSUE_TEMPLATE/bb-bug.yml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/.github/ISSUE_TEMPLATE/bb-bug.yml)
-- [.github/ISSUE_TEMPLATE/bb-documentacao.yml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/.github/ISSUE_TEMPLATE/bb-documentacao.yml)
-- [.github/ISSUE_TEMPLATE/bb-epico.yml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/.github/ISSUE_TEMPLATE/bb-epico.yml)
-- [.github/ISSUE_TEMPLATE/bb-fundacao.yml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/.github/ISSUE_TEMPLATE/bb-fundacao.yml)
-- [.github/ISSUE_TEMPLATE/bb-tarefa.yml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/.github/ISSUE_TEMPLATE/bb-tarefa.yml)
-- [.github/ISSUE_TEMPLATE/bb-teste-aceite.yml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/.github/ISSUE_TEMPLATE/bb-teste-aceite.yml)
-- [.github/ISSUE_TEMPLATE/config.yml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/.github/ISSUE_TEMPLATE/config.yml)
-- [.github/dependabot.yml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/.github/dependabot.yml)
-- [.github/pull_request_template.md](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/.github/pull_request_template.md)
-- [.github/workflows/bb-candidata.yml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/.github/workflows/bb-candidata.yml)
-- [.github/workflows/bb-ci.yml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/.github/workflows/bb-ci.yml)
-- [.github/workflows/bb-codeql.yml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/.github/workflows/bb-codeql.yml)
-- [.github/workflows/bb-criar-branches.yml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/.github/workflows/bb-criar-branches.yml)
-- [.github/workflows/bb-encerrar.yml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/.github/workflows/bb-encerrar.yml)
-- [.github/workflows/bb-faxina.yml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/.github/workflows/bb-faxina.yml)
-- [.github/workflows/bb-iniciar-sprint.yml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/.github/workflows/bb-iniciar-sprint.yml)
-- [.github/workflows/bb-integrar-release.yml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/.github/workflows/bb-integrar-release.yml)
-- [.github/workflows/bb-kanban.yml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/.github/workflows/bb-kanban.yml)
-- [.github/workflows/bb-mesclar-pr.yml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/.github/workflows/bb-mesclar-pr.yml)
-- [.github/workflows/bb-posses.yml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/.github/workflows/bb-posses.yml)
-- [.github/workflows/bb-publicar-producao.yml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/.github/workflows/bb-publicar-producao.yml)
-- [.github/workflows/bb-publicar-sem-release.yml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/.github/workflows/bb-publicar-sem-release.yml)
-- [.github/workflows/bb-regras-pr.yml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/.github/workflows/bb-regras-pr.yml)
-- [.github/workflows/bb-seguranca.yml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/.github/workflows/bb-seguranca.yml)
-- [.github/workflows/bb-tarefa-de-correcao.yml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/.github/workflows/bb-tarefa-de-correcao.yml)
-- [.github/workflows/bb-ver-paineis.yml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/.github/workflows/bb-ver-paineis.yml)
-- [AGENTS.md](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/AGENTS.md)
-- [CLAUDE.md](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/CLAUDE.md)
-- [bigbang.toml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/bigbang.toml)
+- [.bigbang-producao.json](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/.bigbang-producao.json)
+- [.github/ISSUE_TEMPLATE/bb-bug.yml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/.github/ISSUE_TEMPLATE/bb-bug.yml)
+- [.github/ISSUE_TEMPLATE/bb-documentacao.yml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/.github/ISSUE_TEMPLATE/bb-documentacao.yml)
+- [.github/ISSUE_TEMPLATE/bb-epico.yml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/.github/ISSUE_TEMPLATE/bb-epico.yml)
+- [.github/ISSUE_TEMPLATE/bb-fundacao.yml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/.github/ISSUE_TEMPLATE/bb-fundacao.yml)
+- [.github/ISSUE_TEMPLATE/bb-tarefa.yml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/.github/ISSUE_TEMPLATE/bb-tarefa.yml)
+- [.github/ISSUE_TEMPLATE/bb-teste-aceite.yml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/.github/ISSUE_TEMPLATE/bb-teste-aceite.yml)
+- [.github/ISSUE_TEMPLATE/config.yml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/.github/ISSUE_TEMPLATE/config.yml)
+- [.github/dependabot.yml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/.github/dependabot.yml)
+- [.github/pull_request_template.md](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/.github/pull_request_template.md)
+- [.github/workflows/bb-candidata.yml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/.github/workflows/bb-candidata.yml)
+- [.github/workflows/bb-ci.yml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/.github/workflows/bb-ci.yml)
+- [.github/workflows/bb-codeql.yml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/.github/workflows/bb-codeql.yml)
+- [.github/workflows/bb-criar-branches.yml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/.github/workflows/bb-criar-branches.yml)
+- [.github/workflows/bb-encerrar.yml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/.github/workflows/bb-encerrar.yml)
+- [.github/workflows/bb-faxina.yml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/.github/workflows/bb-faxina.yml)
+- [.github/workflows/bb-iniciar-sprint.yml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/.github/workflows/bb-iniciar-sprint.yml)
+- [.github/workflows/bb-integrar-release.yml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/.github/workflows/bb-integrar-release.yml)
+- [.github/workflows/bb-kanban.yml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/.github/workflows/bb-kanban.yml)
+- [.github/workflows/bb-mesclar-pr.yml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/.github/workflows/bb-mesclar-pr.yml)
+- [.github/workflows/bb-posses.yml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/.github/workflows/bb-posses.yml)
+- [.github/workflows/bb-publicar-producao.yml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/.github/workflows/bb-publicar-producao.yml)
+- [.github/workflows/bb-publicar-sem-release.yml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/.github/workflows/bb-publicar-sem-release.yml)
+- [.github/workflows/bb-regras-pr.yml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/.github/workflows/bb-regras-pr.yml)
+- [.github/workflows/bb-seguranca.yml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/.github/workflows/bb-seguranca.yml)
+- [.github/workflows/bb-tarefa-de-correcao.yml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/.github/workflows/bb-tarefa-de-correcao.yml)
+- [.github/workflows/bb-ver-paineis.yml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/.github/workflows/bb-ver-paineis.yml)
+- [AGENTS.md](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/AGENTS.md)
+- [CLAUDE.md](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/CLAUDE.md)
+- [bigbang.toml](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/bigbang.toml)
 
 Os caminhos e cenários acima demonstram rastreabilidade; o resultado da execução é conferido na CI do SHA entregue.
 
@@ -81,8 +81,10 @@ Os caminhos e cenários acima demonstram rastreabilidade; o resultado da execuç
 
 Estes testes pertencem à release oficial do framework: comprovam seus contratos de geração, Wiki, comunidade, Flash e faxina. A integração deste sistema é verificada separadamente pela CI do SHA final, `bb verificar` e pelos portões documentais/comunitários, sem confundir os dois tipos de evidência.
 
-## Ponte de compatibilidade do validador confiado
+## Transição dos validadores concluída no código
 
-A branch de destino ainda executa o Big Bang 1.5.5 para julgar o PR de atualização. Esse código confiado lê RNs locais e a tabela de dependências de STACK.md; ele ainda não sabe resolver a Wiki. O commit [`c88b3aeb21bdbb8b5c84a7aa8f202376f23e2c86`](https://github.com/BrunodosSantosVaz/screenfakecam/commit/c88b3aeb21bdbb8b5c84a7aa8f202376f23e2c86) preserva somente esses contratos de entrada, explicitamente classificados no manifesto. A documentação oficial continua na Wiki. Nenhum portão é desligado ou substituído.
+As branches confiadas main e develop receberam o Big Bang 2.0.0 pela primeira etapa. A issue [#96](https://github.com/BrunodosSantosVaz/screenfakecam/issues/96) instala o pacote oficial 2.0.1 e remove as RNs locais e a tabela STACK transitórias, incluindo as exceções do manifesto. A Wiki foi confirmada antes da remoção; aliases, regras e testes de aceite permanecem íntegros. O validador confiado resolve esses documentos na Wiki fixada. Revisão, CI e publicação sem release continuam obrigatórias antes de encerrar a entrega.
 
-Depois da atualização oficial na main/develop, uma tarefa própria remove os contratos transitórios, pois o validador 2.0.0 lê os aliases da Wiki publicada. Essa remoção passa por PR, CI e revisão independente. RNs/aceites e artefato continuam inalterados. A migração só termina depois dessa segunda etapa; a presença temporária é declarada, não conclusão documental definitiva.
+## Atualização oficial 2.0.1
+
+O pacote verificado por SHA-256 e atestação atualiza o validador de badges: imagem e destino externo são conferidos separadamente, inclusive com parênteses em URL ou título, escapes e URLs delimitadas. Links internos inválidos bloqueiam a entrega. Configuração do projeto conserva perfil, alvo, comandos, painéis e permissões; somente a versão do framework muda. Sem nova versão ou compilação do artefato. A CI completa verifica esta mudança estrutural no SHA final.

@@ -1,6 +1,6 @@
 # Visor, estados e teclado
 
-Código documentado `57179094f500dea3311c366f651c0a7de50658b9`. Requisitos: RN-0001, RN-0002, RN-0004, RN-0005.
+Código documentado `84dad435d16e169d16721bec724ca3ac1c6c3069`. Requisitos: RN-0001, RN-0002, RN-0004, RN-0005.
 
 ## Finalidade
 
@@ -36,8 +36,8 @@ Usuário vê loading, saving, saveFailed e foto anterior quando disponível. Tes
 
 ## Fontes e evidências
 
-- [app/src/main/java/io/github/brunodossantosvaz/screenfakecam/ui/ViewfinderScreen.kt](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/app/src/main/java/io/github/brunodossantosvaz/screenfakecam/ui/ViewfinderScreen.kt)
-- [app/src/main/java/io/github/brunodossantosvaz/screenfakecam/ui/ViewfinderViewModel.kt](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/app/src/main/java/io/github/brunodossantosvaz/screenfakecam/ui/ViewfinderViewModel.kt)
+- [app/src/main/java/io/github/brunodossantosvaz/screenfakecam/ui/ViewfinderScreen.kt](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/app/src/main/java/io/github/brunodossantosvaz/screenfakecam/ui/ViewfinderScreen.kt)
+- [app/src/main/java/io/github/brunodossantosvaz/screenfakecam/ui/ViewfinderViewModel.kt](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/app/src/main/java/io/github/brunodossantosvaz/screenfakecam/ui/ViewfinderViewModel.kt)
 - Cenário existente `app/src/test/java/io/github/brunodossantosvaz/screenfakecam/ui/ViewfinderKeyboardTest.kt:ViewfinderKeyboardTest`.
 
 Os caminhos e cenários acima demonstram rastreabilidade; o resultado da execução é conferido na CI do SHA entregue.

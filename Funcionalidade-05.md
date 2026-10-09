@@ -1,6 +1,6 @@
 # Foto salva, compartilhamento e navegação
 
-Código documentado `57179094f500dea3311c366f651c0a7de50658b9`. Requisitos: RN-0003, RN-0005, RN-0007.
+Código documentado `84dad435d16e169d16721bec724ca3ac1c6c3069`. Requisitos: RN-0003, RN-0005, RN-0007.
 
 ## Finalidade
 
@@ -36,8 +36,8 @@ Foto permanece na galeria ou destino escolhido; o app não tem conta, nuvem, fee
 
 ## Fontes e evidências
 
-- [app/src/main/java/io/github/brunodossantosvaz/screenfakecam/ui/MainActivity.kt](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/app/src/main/java/io/github/brunodossantosvaz/screenfakecam/ui/MainActivity.kt)
-- [app/src/main/java/io/github/brunodossantosvaz/screenfakecam/ui/SavedPhotoScreen.kt](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/app/src/main/java/io/github/brunodossantosvaz/screenfakecam/ui/SavedPhotoScreen.kt)
+- [app/src/main/java/io/github/brunodossantosvaz/screenfakecam/ui/MainActivity.kt](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/app/src/main/java/io/github/brunodossantosvaz/screenfakecam/ui/MainActivity.kt)
+- [app/src/main/java/io/github/brunodossantosvaz/screenfakecam/ui/SavedPhotoScreen.kt](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/app/src/main/java/io/github/brunodossantosvaz/screenfakecam/ui/SavedPhotoScreen.kt)
 - Cenário existente `app/src/test/java/io/github/brunodossantosvaz/screenfakecam/ui/SavedPhotoScreenTest.kt:SavedPhotoScreenTest`.
 
 Os caminhos e cenários acima demonstram rastreabilidade; o resultado da execução é conferido na CI do SHA entregue.

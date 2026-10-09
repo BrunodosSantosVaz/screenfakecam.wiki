@@ -1,6 +1,6 @@
 # Enquadramento, zoom e arraste
 
-Código documentado `57179094f500dea3311c366f651c0a7de50658b9`. Requisitos: RN-0001, RN-0002, RN-0004.
+Código documentado `84dad435d16e169d16721bec724ca3ac1c6c3069`. Requisitos: RN-0001, RN-0002, RN-0004.
 
 ## Finalidade
 
@@ -36,7 +36,7 @@ Retorna região exata do bitmap decodificado, sem filtros, rotação manual ou e
 
 ## Fontes e evidências
 
-- [app/src/main/java/io/github/brunodossantosvaz/screenfakecam/domain/Framing.kt](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/app/src/main/java/io/github/brunodossantosvaz/screenfakecam/domain/Framing.kt)
+- [app/src/main/java/io/github/brunodossantosvaz/screenfakecam/domain/Framing.kt](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/app/src/main/java/io/github/brunodossantosvaz/screenfakecam/domain/Framing.kt)
 - Cenário existente `app/src/test/java/io/github/brunodossantosvaz/screenfakecam/domain/FramingTest.kt:zoomStaysBetweenOneAndFour`.
 
 Os caminhos e cenários acima demonstram rastreabilidade; o resultado da execução é conferido na CI do SHA entregue.

@@ -1,6 +1,6 @@
 # Seleção de imagem e composição
 
-Código documentado `57179094f500dea3311c366f651c0a7de50658b9`. Requisitos: RN-0001, RN-0003.
+Código documentado `84dad435d16e169d16721bec724ca3ac1c6c3069`. Requisitos: RN-0001, RN-0003.
 
 ## Finalidade
 
@@ -36,9 +36,9 @@ Imagem fica em memória para enquadramento e leitura. A resolução pode ser red
 
 ## Fontes e evidências
 
-- [app/src/main/java/io/github/brunodossantosvaz/screenfakecam/ScreenFakeCamApp.kt](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/app/src/main/java/io/github/brunodossantosvaz/screenfakecam/ScreenFakeCamApp.kt)
-- [app/src/main/java/io/github/brunodossantosvaz/screenfakecam/application/PictureLoader.kt](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/app/src/main/java/io/github/brunodossantosvaz/screenfakecam/application/PictureLoader.kt)
-- [app/src/main/java/io/github/brunodossantosvaz/screenfakecam/infrastructure/AndroidPictureLoader.kt](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/app/src/main/java/io/github/brunodossantosvaz/screenfakecam/infrastructure/AndroidPictureLoader.kt)
+- [app/src/main/java/io/github/brunodossantosvaz/screenfakecam/ScreenFakeCamApp.kt](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/app/src/main/java/io/github/brunodossantosvaz/screenfakecam/ScreenFakeCamApp.kt)
+- [app/src/main/java/io/github/brunodossantosvaz/screenfakecam/application/PictureLoader.kt](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/app/src/main/java/io/github/brunodossantosvaz/screenfakecam/application/PictureLoader.kt)
+- [app/src/main/java/io/github/brunodossantosvaz/screenfakecam/infrastructure/AndroidPictureLoader.kt](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/app/src/main/java/io/github/brunodossantosvaz/screenfakecam/infrastructure/AndroidPictureLoader.kt)
 - Cenário existente `app/src/test/java/io/github/brunodossantosvaz/screenfakecam/infrastructure/AndroidPictureLoaderTest.kt:AndroidPictureLoaderTest`.
 
 Os caminhos e cenários acima demonstram rastreabilidade; o resultado da execução é conferido na CI do SHA entregue.

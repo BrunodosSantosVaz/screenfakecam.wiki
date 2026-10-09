@@ -7,6 +7,7 @@ Todas as mudanças relevantes deste sistema, no formato
 
 ### Corrigido
 
+- Wiki como fonte oficial, cobertura funcional completa, navegação e matriz rastreável; Big Bang 2.0.1 oficial e retirada da ponte de validação antiga. README aponta à Wiki, Discussions e painéis públicos de leitura. Artefato publicado preservado, sem nova versão do sistema.
 - Documentação atual da produção v0.3.2, com recibos da CI/candidata/assinatura/SBOM/homologação e promoção
   dos mesmos bytes; screenshot real e limites do ensaio Android emulado (#84). Sem nova versão do APK.
 
