@@ -107,7 +107,7 @@ O passo a passo completo, com os detalhes de cada versão do Android, está no [
 ## Para desenvolvedores
 
 **Stack:** Kotlin 2.4 + Jetpack Compose (Material 3), minSdk 26, ZXing para os códigos; sem servidor, sem banco,
-sem internet. Decisões em [`STACK.md`](Tecnologia) e [`docs/decisoes/`](https://github.com/BrunodosSantosVaz/screenfakecam/blob/84dad435d16e169d16721bec724ca3ac1c6c3069/docs/decisoes).
+sem internet. Decisões em [`STACK.md`](Tecnologia) e [`docs/decisoes/`](Historico).
 
 **Estrutura:**
 
