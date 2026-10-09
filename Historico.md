@@ -16,6 +16,6 @@
 - [71-documentacao-producao](Historico-docs-validacao-71-documentacao-producao)
 - [84-producao-032](Historico-docs-validacao-84-producao-032)
 
-Esta migração preserva o conhecimento dos documentos originais e o histórico Git da Wiki. Aplicativo 0.3.2 permanece produção; atualização do framework e fonte documental ocorre em ciclo sem release do aplicativo. Fontes e decisões atuais são identificadas pelo commit `57179094f500dea3311c366f651c0a7de50658b9`.
+Esta migração preserva o conhecimento dos documentos originais e o histórico Git da Wiki. Aplicativo 0.3.2 permanece produção; atualização do framework e fonte documental ocorre em ciclo sem release do aplicativo. Fontes e decisões atuais são identificadas pelo commit `84dad435d16e169d16721bec724ca3ac1c6c3069`.
 
 - [ADR-0006-wiki-publica-e-flash](ADR-0006-wiki-publica-e-flash)
