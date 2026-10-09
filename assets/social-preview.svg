@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="ScreenFakeCam — Sua imagem vira o visor">
+ <rect width="1280" height="640" fill="#000000"/>
+ <circle cx="1190" cy="42" r="340" fill="#FFC107" opacity="0.04"/>
+ <circle cx="1180" cy="40" r="238" fill="none" stroke="#FFC107" opacity="0.12" stroke-width="2"/>
+ <path d="M72 74H1208" stroke="#FFC107" stroke-width="3" opacity="0.65"/>
+ <svg x="70" y="198" width="240" height="240" viewBox="0 0 96 96">
+  <title id="t">ScreenFakeCam</title>
+  <rect width="96" height="96" rx="22" fill="#000000"/>
+  <path d="M30 26h36l5 8h7a6 6 0 0 1 6 6v32a6 6 0 0 1-6 6H18a6 6 0 0 1-6-6V40a6 6 0 0 1 6-6h7z" fill="none" stroke="#FFC107" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="31" y="43" width="34" height="26" rx="3" fill="#FFC107"/>
+  <path d="M33 66l9-11 7 8 5-5 9 8z" fill="#000000"/>
+  <circle cx="57" cy="50" r="3.5" fill="#000000"/>
+</svg>
+ <g font-family="DejaVu Sans, sans-serif">
+  <text x="356" y="195" fill="#FFC107" font-size="19" letter-spacing="3">CÓDIGO ABERTO · COMUNIDADE · DOCUMENTAÇÃO</text>
+  <text x="350" y="294" fill="#FFFFFF" font-size="64" font-weight="700">ScreenFakeCam</text>
+  <text x="356" y="361" fill="#FFC107" font-size="31">Sua imagem vira o visor</text>
+  <text x="356" y="422" fill="#D6DFEC" font-size="22">Enquadre. Capture. Leia QR codes.</text>
+  <text x="76" y="552" fill="#BBC8DA" font-size="20">github.com/BrunodosSantosVaz/screenfakecam</text>
+ </g>
+ <rect x="76" y="487" width="1128" height="1" fill="#FFC107" opacity="0.25"/>
+</svg>

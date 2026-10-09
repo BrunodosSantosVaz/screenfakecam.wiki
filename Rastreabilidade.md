@@ -1,0 +1,26 @@
+# Rastreabilidade e cobertura documental
+
+Aplicativo **0.3.2**, framework **2.0.0**. Código `57179094f500dea3311c366f651c0a7de50658b9`. Inventário de **68 fontes** e **10 funcionalidades/módulos**, todos relacionados abaixo. Hashes de fontes são prefixados SHA-256 no manifesto. A revisão independente e a CI do PR confirmam conteúdo e execução; contar páginas não é prova de entrega.
+
+| Funcionalidade | Requisito/regra | Página oficial | Cenário existente | Commit |
+| --- | --- | --- | --- | --- |
+| SCREEN-01 — Seleção de imagem e composição | RN-0001, RN-0003 | [Fluxo completo](Funcionalidade-01) | `app/src/test/java/io/github/brunodossantosvaz/screenfakecam/infrastructure/AndroidPictureLoaderTest.kt:AndroidPictureLoaderTest` | `57179094f500dea3311c366f651c0a7de50658b9` |
+| SCREEN-02 — Enquadramento, zoom e arraste | RN-0001, RN-0002, RN-0004 | [Fluxo completo](Funcionalidade-02) | `app/src/test/java/io/github/brunodossantosvaz/screenfakecam/domain/FramingTest.kt:zoomStaysBetweenOneAndFour` | `57179094f500dea3311c366f651c0a7de50658b9` |
+| SCREEN-03 — Visor, estados e teclado | RN-0001, RN-0002, RN-0004, RN-0005 | [Fluxo completo](Funcionalidade-03) | `app/src/test/java/io/github/brunodossantosvaz/screenfakecam/ui/ViewfinderKeyboardTest.kt:ViewfinderKeyboardTest` | `57179094f500dea3311c366f651c0a7de50658b9` |
+| SCREEN-04 — Captura e gravação de foto | RN-0003, RN-0004, RN-0005 | [Fluxo completo](Funcionalidade-04) | `app/src/test/java/io/github/brunodossantosvaz/screenfakecam/infrastructure/AndroidPhotoStoreTest.kt:savesTheRegionAsANewJpegWhereTheUserChose` | `57179094f500dea3311c366f651c0a7de50658b9` |
+| SCREEN-05 — Foto salva, compartilhamento e navegação | RN-0003, RN-0005, RN-0007 | [Fluxo completo](Funcionalidade-05) | `app/src/test/java/io/github/brunodossantosvaz/screenfakecam/ui/SavedPhotoScreenTest.kt:SavedPhotoScreenTest` | `57179094f500dea3311c366f651c0a7de50658b9` |
+| SCREEN-06 — Leitura offline de QR e códigos | RN-0006 | [Fluxo completo](Funcionalidade-06) | `app/src/test/java/io/github/brunodossantosvaz/screenfakecam/infrastructure/ZxingCodeReaderTest.kt:ZxingCodeReaderTest` | `57179094f500dea3311c366f651c0a7de50658b9` |
+| SCREEN-07 — Resultado e política de links | RN-0006, RN-0007 | [Fluxo completo](Funcionalidade-07) | `app/src/test/java/io/github/brunodossantosvaz/screenfakecam/domain/LinkPolicyTest.kt:LinkPolicyTest` | `57179094f500dea3311c366f651c0a7de50658b9` |
+| SCREEN-08 — Tema, recursos e acessibilidade | RN-0003, RF-DESIGN | [Fluxo completo](Funcionalidade-08) | `app/src/test/java/io/github/brunodossantosvaz/screenfakecam/ui/LauncherIconTest.kt:LauncherIconTest` | `57179094f500dea3311c366f651c0a7de50658b9` |
+| SCREEN-09 — Build, contratos e distribuição | RF-ENTREGA | [Fluxo completo](Funcionalidade-09) | `app/src/test/java/io/github/brunodossantosvaz/screenfakecam/infrastructure/ReleaseDependencyLockTest.kt:ReleaseDependencyLockTest` | `57179094f500dea3311c366f651c0a7de50658b9` |
+| SCREEN-10 — Esteira, manutenção e documentação pública | RF-ENTREGA | [Fluxo completo](Funcionalidade-10) | `.bigbang/tests/test_workflows.py:PipelinesSeguros` | `57179094f500dea3311c366f651c0a7de50658b9` |
+
+## Inventário e exclusões
+
+As raízes incluem toda implementação do sistema, recursos, scripts, contratos, build, configuração e Actions geradas. Novas fontes nessas raízes sem rastreio bloqueiam entrega. Testes são evidências separadas; Markdown histórico não é módulo. A camada .bigbang é uma dependência oficial versionada, com sua [matriz própria](https://github.com/BrunodosSantosVaz/big-bang/wiki/Rastreabilidade) e [release 2.0.0](https://github.com/BrunodosSantosVaz/big-bang/releases/tag/v2.0.0). Sua integração local, configuração e Actions são inventariadas aqui.
+
+## Como conferir
+
+`bb documentacao inventario` lista fontes e hashes. `bb documentacao validar --publicada --comunidade` exige conteúdo, rastreabilidade, links, HEAD oficial e comunidade. Atualizar só o hash sem rever comportamento não é permitido. Os testes citados existem; resultado atual é responsabilidade da CI do SHA entregue.
+
+A proposta da Wiki tem Git próprio, base fixada, branch de revisão e publicação por fast-forward. Mudança concorrente bloqueia publicação, sem força ou perda de conteúdo. Originais só são retirados após confirmar HEAD oficial. Identificação de commits do código e da Wiki consta no manifesto e no PR.
