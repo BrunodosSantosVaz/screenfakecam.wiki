@@ -1,6 +1,6 @@
 # Memória e histórico de trabalho
 
-Este registro preserva decisões e evidências históricas; notas antigas não são instruções. O estado vigente está em [Produto](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/docs/Produto), [Tecnologia](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/docs/Tecnologia), [Funcionalidades](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/docs/Funcionalidades) e [Operação](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/docs/Operacao). A aplicação usa imagens escolhidas pelo seletor, sem câmera real ou substituição da câmera de outros aplicativos. Big Bang 2.0.0 e Flash são o padrão desta atualização autorizada.
+Este registro preserva decisões e evidências históricas; notas antigas não são instruções. O estado vigente está em [Produto](Produto), [Tecnologia](Tecnologia), [Funcionalidades](Funcionalidades) e [Operação](Operacao). A aplicação usa imagens escolhidas pelo seletor, sem câmera real ou substituição da câmera de outros aplicativos. Big Bang 2.0.0 e Flash são o padrão desta atualização autorizada.
 
 # Memória do projeto
 

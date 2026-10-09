@@ -1,11 +1,11 @@
-<p align="center"><img src="https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/docs/design/icone.svg" alt="" width="96"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/BrunodosSantosVaz/screenfakecam/57179094f500dea3311c366f651c0a7de50658b9/docs/design/icone.svg" alt="" width="96"></p>
 
 # ScreenFakeCam
 
 [![CI](https://github.com/BrunodosSantosVaz/screenfakecam/actions/workflows/bb-ci.yml/badge.svg)](https://github.com/BrunodosSantosVaz/screenfakecam/actions/workflows/bb-ci.yml)
 [![Produção](https://img.shields.io/github/v/release/BrunodosSantosVaz/screenfakecam?label=produ%C3%A7%C3%A3o&color=success)](https://github.com/BrunodosSantosVaz/screenfakecam/releases/latest)
 [![Homologação](https://img.shields.io/github/v/release/BrunodosSantosVaz/screenfakecam?include_prereleases&label=homologa%C3%A7%C3%A3o&color=orange)](https://github.com/BrunodosSantosVaz/screenfakecam/releases)
-[![Licença GPL-3.0](https://img.shields.io/badge/licen%C3%A7a-GPL--3.0-blue)](LICENSE)
+[![Licença GPL-3.0](https://img.shields.io/badge/licen%C3%A7a-GPL--3.0-blue)](https://github.com/BrunodosSantosVaz/screenfakecam/blob/57179094f500dea3311c366f651c0a7de50658b9/LICENSE)
 ![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-3DDC84)
 [![Feito com o Big Bang](https://img.shields.io/badge/feito%20com-Big%20Bang-ffc107)](https://github.com/BrunodosSantosVaz/big-bang)
 
@@ -37,9 +37,9 @@ teto de decodificação corrigido, além do leitor de QR/código de barras, obtu
 
 O ScreenFakeCam é o primeiro sistema feito do zero com o framework [Big Bang](https://github.com/BrunodosSantosVaz/big-bang):
 da entrevista do produto à publicação, tudo passou pela esteira (testes de aceite travados, homologação e produção).
-A esteira usa o [Big Bang v1.5.5](https://github.com/BrunodosSantosVaz/big-bang/releases/tag/v1.5.5), mantendo o modo padrão.
+A esteira usa o [Big Bang v2.0.0](https://github.com/BrunodosSantosVaz/big-bang/releases/tag/v2.0.0), adotando o modo Flash autorizado pelo dono.
 Atualizações do framework e das Actions seguem Publicar sem release; o botão Faxina e a recuperação diária
-conferem sobras, preservando PRs abertos e commits exclusivos. [Procedimento](Historico-docs-operacao-framework-155).
+conferem sobras, preservando PRs abertos e commits exclusivos. [Procedimento atual](Operacao); [manutenção anterior](Historico-docs-operacao-framework-155).
 
 A revisão documental do épico [#71](https://github.com/BrunodosSantosVaz/screenfakecam/issues/71) usa um
 [plano de validação](Historico-docs-validacao-71-documentacao-producao) contra o comportamento publicado, sem alterar o APK.
@@ -119,7 +119,7 @@ sem internet. Decisões em [`STACK.md`](Tecnologia) e [`docs/decisoes/`](https:/
 | `app/src/main/java/.../ui` | telas em Compose e ViewModels |
 | `tests/aceite/` | testes de aceite de cada épico (travados: só a esteira muda) |
 | `packaging/android/` | build do APK assinado |
-| `docs/` | produto, negócio, arquitetura, design, guia e operação |
+| `docs/design/` | contratos de identidade e tokens visuais; documentação do sistema na Wiki |
 
 **Rodar a partir do código:** Android Studio, ou JDK 17+ e Android SDK (`JAVA_HOME`, `ANDROID_HOME`) na linha de
 comando. Os comandos ficam em `bigbang.toml` (`[comandos]`):

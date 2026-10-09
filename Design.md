@@ -103,10 +103,12 @@ rótulo acessível (`contentDescription`); nas ações principais, ícone com te
 
 ## Acessibilidade
 
-**WCAG 2.2 nível AA**: contraste (tabela acima), TalkBack com rótulos em todo ícone, foco visível em âmbar,
+**Meta aprovada na Fundação — WCAG 2.2 nível AA**: contraste (tabela acima), TalkBack com rótulos em todo ícone, foco visível em âmbar,
 navegação por teclado/D-pad (setas movem o enquadramento, +/- mudam o zoom), anúncio do zoom e das trocas de tela,
 movimento reduzido respeitado (sem flash animado). Na CI, os testes de UI Compose conferem rótulos e o Android Lint
 as regras de acessibilidade.
+
+**Situação verificada do código atual:** o contrato acima é uma meta, não certificado de conformidade. ViewfinderScreen anima um flash de 300 ms ao obturar; não há condição específica de movimento reduzido nesse trecho. Testes automáticos e evidência de emulador cobrem rótulos, foco/teclado e telas, mas não comprovam auditoria física completa com TalkBack nem conformidade universal WCAG AA. Essa limitação permanece explícita; a migração documental não altera o APK.
 
 ## Formatos pt-BR
 
@@ -119,7 +121,7 @@ as regras de acessibilidade.
 
 ## Protótipo aprovado
 
-`docs/prototipos/fundacao/index.html` (navegável; abra no navegador). Links diretos para revisão: `#visor:paisagem`,
+[Baixar protótipo histórico HTML](https://raw.githubusercontent.com/wiki/BrunodosSantosVaz/screenfakecam/assets/prototipos/fundacao/index.html) e abrir localmente no navegador. O protótipo é evidência da Fundação, não o aplicativo publicado. Links diretos para revisão: `#visor:paisagem`,
 `#salva:paisagem`, `#resultado:qr`, `#resultado:paisagem` (erro), `#seletor`. Issue da Fundação F3: #8.
 
 ## Histórico de mudanças
