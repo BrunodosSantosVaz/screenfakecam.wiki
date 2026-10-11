@@ -22,3 +22,7 @@ Os recibos finais de CI/publicação são registrados na issue; referências his
 ## Transição dos validadores concluída no código
 
 As branches confiadas main e develop receberam o Big Bang 2.0.0 pela primeira etapa. A issue [#96](https://github.com/BrunodosSantosVaz/screenfakecam/issues/96) instala o pacote oficial 2.0.1 e remove as RNs locais e a tabela STACK transitórias, incluindo as exceções do manifesto. A Wiki foi confirmada antes da remoção; aliases, regras e testes de aceite permanecem íntegros. O validador confiado resolve esses documentos na Wiki fixada. Revisão, CI e publicação sem release continuam obrigatórias antes de encerrar a entrega.
+
+## Piloto da v3 — configuração
+
+A [migração guiada](Operacao-migracao-v3) normaliza a configuração para inglês v3 e mantém três painéis e epic-branch nesta parte. A alteração não publica artefato nem altera controles do GitHub. Cada etapa exige simulação, snapshot separado, volta testada e PR revisado antes da seguinte.

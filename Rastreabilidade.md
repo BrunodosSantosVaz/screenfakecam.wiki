@@ -1,6 +1,6 @@
 # Rastreabilidade e cobertura documental
 
-Aplicativo **0.3.2**, framework **3.0.0**. Código `53ff8d21d1beb3482e12ad23175928cb97813357`. Inventário de **68 fontes** e **10 funcionalidades/módulos**, todos relacionados abaixo. Hashes de fontes são prefixados SHA-256 no manifesto. A revisão independente e a CI do PR confirmam conteúdo e execução; contar páginas não é prova de entrega.
+Aplicativo **0.3.2**, framework **3.0.0**. Código `6fd89fcc88c156d5ec092de4c1421838325e7bc5`. Inventário de **68 fontes** e **10 funcionalidades/módulos**, todos relacionados abaixo. Hashes de fontes são prefixados SHA-256 no manifesto. A revisão independente e a CI do PR confirmam conteúdo e execução; contar páginas não é prova de entrega.
 
 | Funcionalidade | Requisito/regra | Página oficial | Cenário existente | Commit |
 | --- | --- | --- | --- | --- |
@@ -13,7 +13,7 @@ Aplicativo **0.3.2**, framework **3.0.0**. Código `53ff8d21d1beb3482e12ad231759
 | SCREEN-07 — Resultado e política de links | RN-0006, RN-0007 | [Fluxo completo](Funcionalidade-07) | `app/src/test/java/io/github/brunodossantosvaz/screenfakecam/domain/LinkPolicyTest.kt:LinkPolicyTest` | `84dad435d16e169d16721bec724ca3ac1c6c3069` |
 | SCREEN-08 — Tema, recursos e acessibilidade | RN-0003, RF-DESIGN | [Fluxo completo](Funcionalidade-08) | `app/src/test/java/io/github/brunodossantosvaz/screenfakecam/ui/LauncherIconTest.kt:LauncherIconTest` | `84dad435d16e169d16721bec724ca3ac1c6c3069` |
 | SCREEN-09 — Build, contratos e distribuição | RF-ENTREGA | [Fluxo completo](Funcionalidade-09) | `app/src/test/java/io/github/brunodossantosvaz/screenfakecam/infrastructure/ReleaseDependencyLockTest.kt:ReleaseDependencyLockTest` | `84dad435d16e169d16721bec724ca3ac1c6c3069` |
-| SCREEN-10 — Esteira, manutenção e documentação pública | RF-ENTREGA | [Fluxo completo](Funcionalidade-10) | `.bigbang/tests/test_bb_gerar.py:test_composicao_compilado_sem_alvo`<br>`.bigbang/tests/test_wiki.py:test_cli_proposal_review_and_publication_preserve_original_until_confirmed`<br>`.bigbang/tests/test_wiki.py:test_new_implemented_module_without_documentation_blocks_delivery`<br>`.bigbang/tests/test_wiki.py:test_concurrent_owner_change_is_preserved_and_publication_rejected`<br>`.bigbang/tests/test_community_public.py:test_anonymous_reader_cannot_edit_public_board`<br>`.bigbang/tests/test_flash.py:test_structural_changes_run_complete_suite`<br>`.bigbang/tests/test_faxina.py:test_apaga_o_que_terminou_e_avisa_o_resto` | `53ff8d21d1beb3482e12ad23175928cb97813357` |
+| SCREEN-10 — Esteira, manutenção e documentação pública | RF-ENTREGA | [Fluxo completo](Funcionalidade-10) | `.bigbang/tests/test_bb_gerar.py:test_composicao_compilado_sem_alvo`<br>`.bigbang/tests/test_wiki.py:test_cli_proposal_review_and_publication_preserve_original_until_confirmed`<br>`.bigbang/tests/test_wiki.py:test_new_implemented_module_without_documentation_blocks_delivery`<br>`.bigbang/tests/test_wiki.py:test_concurrent_owner_change_is_preserved_and_publication_rejected`<br>`.bigbang/tests/test_community_public.py:test_anonymous_reader_cannot_edit_public_board`<br>`.bigbang/tests/test_flash.py:test_structural_changes_run_complete_suite`<br>`.bigbang/tests/test_faxina.py:test_apaga_o_que_terminou_e_avisa_o_resto` | `6fd89fcc88c156d5ec092de4c1421838325e7bc5` |
 
 ## Inventário e exclusões
 
@@ -27,3 +27,5 @@ A proposta da Wiki tem Git próprio, base fixada, branch de revisão e publicaç
 
 A atualização para 3.0.0 altera as fontes geradas de SCREEN-10. Seus links e hashes foram revistos contra a árvore do PR #98; as demais funcionalidades preservam fontes e evidências anteriores. O histórico da matriz não é substituído por alegações de nova execução do artefato. A revisão independente desta proposta ainda está pendente.
 
+
+A parte config do piloto revisa `AGENTS.md` e `bigbang.toml` em SCREEN-10; os dois hashes foram renovados no manifesto após conferir a normalização para chaves em inglês e a remoção completa da citação do framework, preservando fontes e evidências da aplicação.

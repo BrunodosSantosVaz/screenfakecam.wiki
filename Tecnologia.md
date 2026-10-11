@@ -66,7 +66,7 @@ C4Container
 
 ## Cobertura mínima
 
-80% nas camadas de domínio e aplicação, conforme `[testes].cobertura_minima` em `bigbang.toml` e a configuração do Kover.
+80% nas camadas de domínio e aplicação, conforme `[tests].min_coverage` em `bigbang.toml` e a configuração do Kover.
 
 ## Configuração da esteira
 
