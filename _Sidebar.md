@@ -19,7 +19,9 @@
 [Planejamento](https://github.com/users/BrunodosSantosVaz/projects/22), [Execução](https://github.com/users/BrunodosSantosVaz/projects/23), [Bugs](https://github.com/users/BrunodosSantosVaz/projects/24)
 
 
-Aplicativo **0.3.2** · Big Bang **2.0.1** · código `84dad435d16e169d16721bec724ca3ac1c6c3069`.
+Aplicativo **0.3.2** · Big Bang **3.0.0** · código `53ff8d21d1beb3482e12ad23175928cb97813357`.
 
 - [Ambiente e configuração](Ambiente)
 - [Índice de histórico e decisões](Historico)
+
+- [Atualização Big Bang 3.0.0](Operacao-framework-300)

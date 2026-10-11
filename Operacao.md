@@ -11,7 +11,9 @@ Distribuição oficial: APK assinado na release v0.3.2. Instalação exige Andro
 
 ## Manutenção atual do framework
 
-Big Bang **2.0.1** instalado pelo atualizador oficial com verificação SHA-256 e atestação. PR [#97](https://github.com/BrunodosSantosVaz/screenfakecam/pull/97) e issue [#96](https://github.com/BrunodosSantosVaz/screenfakecam/issues/96) registram esta entrega. Modo **Flash** foi autorizado; testes permanecem escritos antes, rodados ao final, com suíte completa na mudança estrutural da esteira e antes de produção.
+Big Bang **3.0.0** instalado pelo atualizador oficial com verificação SHA-256 e atestação. PR [#98](https://github.com/BrunodosSantosVaz/screenfakecam/pull/98) e issue [#259](https://github.com/BrunodosSantosVaz/big-bang/issues/259) registram esta entrega. Modo **Flash** foi autorizado; testes permanecem escritos antes, rodados ao final, com suíte completa na mudança estrutural da esteira e antes de produção.
+
+A página [Atualização Big Bang 3.0.0](Operacao-framework-300) registra o procedimento operacional, evidências locais de verificação, preservação de snapshot protegido e plano de volta da etapa.
 
 Publicar sem release conserva versão e bytes do artefato. Executa-se simulação antes da publicação real autorizada, revisão independente e CI do SHA entregue. A Wiki precisa estar publicada e validada; nenhum scanner ou teste é desligado. Na finalização, apenas branches incorporadas e sem trabalho exclusivo são removidas.
 

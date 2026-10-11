@@ -37,7 +37,7 @@ teto de decodificação corrigido, além do leitor de QR/código de barras, obtu
 
 O ScreenFakeCam é o primeiro sistema feito do zero com o framework [Big Bang](https://github.com/BrunodosSantosVaz/big-bang):
 da entrevista do produto à publicação, tudo passou pela esteira (testes de aceite travados, homologação e produção).
-A esteira usa o [Big Bang v2.0.1](https://github.com/BrunodosSantosVaz/big-bang/releases/tag/v2.0.1), adotando o modo Flash autorizado pelo dono.
+A esteira usa o [Big Bang v3.0.0](https://github.com/BrunodosSantosVaz/big-bang/releases/tag/v3.0.0), adotando o modo Flash autorizado pelo dono.
 Atualizações do framework e das Actions seguem Publicar sem release; o botão Faxina e a recuperação diária
 conferem sobras, preservando PRs abertos e commits exclusivos. [Procedimento atual](Operacao); [manutenção anterior](Historico-docs-operacao-framework-155).
 

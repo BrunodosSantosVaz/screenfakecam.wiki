@@ -2,7 +2,7 @@
 
 Aplicativo Android offline que transforma uma imagem escolhida em visor enquadrável, salva uma nova foto e lê QR codes/códigos de barras.
 
-Documentação oficial em português do Brasil. Aplicativo **0.3.2**, framework **Big Bang 2.0.1**, modo **Flash**. Código documentado `84dad435d16e169d16721bec724ca3ac1c6c3069`; esta manutenção preserva o binário de produção. Evidências atuais de integração estão no [PR #97](https://github.com/BrunodosSantosVaz/screenfakecam/pull/97).
+Documentação oficial em português do Brasil. Aplicativo **0.3.2**, framework **Big Bang 3.0.0**, modo **Flash**. Código documentado `53ff8d21d1beb3482e12ad23175928cb97813357`; esta manutenção preserva o binário de produção. Evidências atuais de integração estão no [PR #98](https://github.com/BrunodosSantosVaz/screenfakecam/pull/98).
 
 ## Comece por aqui
 
